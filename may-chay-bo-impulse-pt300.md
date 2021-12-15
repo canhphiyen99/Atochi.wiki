@@ -4,7 +4,7 @@
 
 <h2 dir="ltr" style="text-align:justify"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><strong>1. Thông tin về máy chạy bộ Impulse PT300</strong></span></span></h2>
 
-<p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em><img alt="Máy chạy bộ Impulse" src="https://lh3.googleusercontent.com/JCuQ71h7cSTmgL2WLGnbHsBPxH336Uvxlvo-H_3cJ7cCuifbql6Roetn86MFn7jvKb6iS9aD_v-IZMO_d9ex6wdMNGmsNHsP-WJn-mcegTy_acKmiGvuPLTQj8AT5gqw0XqnoLY6" style="height:517px; margin-left:0px; margin-top:0px; width:602px" /></em></span></span></p>
+<p dir="ltr" style="text-align:center"><span style="background-color:transparent; color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"><img src="https://lh4.googleusercontent.com/UQ7LAkGzpXk6Kb0AEtvWREeIESTwSbyLdT1WsmxnJ0tzqxx_CiC_LDylHf0WYoZch4ENd-GmjDAHQGU1nXdNeS-eBJuMgvFsoSsphwTVrQuUZc-dfxz4doQbyAoDolT6HKjAIZEr" style="height:600px; margin-left:0px; margin-top:0px; width:600px" /></span></p>
 
 <p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em>Máy chạy bộ Impulse</em></span></span></p>
 
@@ -47,7 +47,7 @@
 
 <p dir="ltr" style="text-align:justify"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><span style="background-color:transparent; color:rgb(0, 0, 0)">Nếu bạn muốn có thêm nhiều thông tin tham khảo, từ đó đưa ra được quyết định mua hàng đúng đắn. Hãy tham khảo ngay thông tin dưới đây về sản phẩm&nbsp;</span><strong><a class="in-cell-link" href="https://www.facebook.com/tapdoanatochivietnam/" target="_blank"><span style="color:#FF0000">máy chạy bộ điện</span></a></strong><span style="background-color:transparent; color:rgb(0, 0, 0)"> Impulse PT300 nhé.</span></span></span></p>
 
-<p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em><img alt="Đánh giá chi tiết về máy chạy bộ Impulse" src="https://lh6.googleusercontent.com/Tgbb1qGs0gpL9q7Gu1wXkevwoJbtOvlg_9x4wzUpZDTxhWH9GaDRQ0eNyqG93sq6Y7yslgYyEZO9-A1s4g_-5VbbIMyFUt1zpA6mn_ZQY23GNrBlyA6Nto1xvtK0qTl0qtlO3RIx" style="height:400px; margin-left:0px; margin-top:0px; width:600px" /></em></span></span></p>
+<p dir="ltr" style="text-align:center"><span style="background-color:transparent; color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"><img src="https://lh4.googleusercontent.com/ebJg9LGSHJec3t_CTAaWpZN2BDYOxSWNtSRZC8ihDxRA_P44EjDTCPr7DHR5K55w7AeKWrcP1HcLK8vyipaGKnF3oZUKxemruGQHK0nLKjIzJZqu_8AYbE7fPJwBUzDOH_jRbAw2" style="height:600px; margin-left:0px; margin-top:0px; width:600px" /></span></p>
 
 <p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em>Đánh giá chi tiết về máy chạy bộ Impulse</em></span></span></p>
 
@@ -104,7 +104,7 @@
 
 <h2 dir="ltr" style="text-align:justify"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><strong>3. Địa điểm cung cấp máy chạy bộ Kingsport BK-9000 đa năng</strong></span></span></h2>
 
-<p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em><img alt="Atochi chuyên cung cấp máy chạy bộ uy tín" src="https://lh5.googleusercontent.com/GVplPj_QUNb0MfHgseSdaMaWNgre7kA6DisAGG7u9fHxNxyYUyQJFLtTFJqE-szts7Hi5McmeDHzNQoiQ_fWOxQ4Q9ZotsDqCXtQeKie7YcKN8yFtLANUkioj0PFsEyrgC3w2MiJ" style="height:486px; margin-left:0px; margin-top:0px; width:600px" /></em></span></span></p>
+<p dir="ltr" style="text-align:center"><span style="background-color:transparent; color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"><img src="https://lh3.googleusercontent.com/8aFkN5Wj1wRKkOpdUwm4AMVsX_GvKFMe5nAXQ3PaVuRIqzLONHB9i3UMlWBW7w6RC61fftBT7bzIzeAbMGIuhXJMzLBF1roBJlBqXubcdg0yfnXxfKKCuE7YthtHFPEG0UtAqm2O" style="height:500px; margin-left:0px; margin-top:0px; width:600px" /></span></p>
 
 <p dir="ltr" style="text-align:center"><span style="font-size:16px"><span style="font-family:arial,helvetica,sans-serif"><em>Atochi chuyên cung cấp máy chạy bộ uy tín</em></span></span></p>
 
